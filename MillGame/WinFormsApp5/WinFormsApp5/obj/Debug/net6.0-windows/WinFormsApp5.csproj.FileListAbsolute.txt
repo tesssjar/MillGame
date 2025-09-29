@@ -1,0 +1,136 @@
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Users\vg150\source\repos\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+I:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+I:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+I:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+I:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+I:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+I:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Users\vg150\OneDrive\Рабочий стол\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+D:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+D:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+D:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+D:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+D:\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+D:\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+C:\Users\user\Desktop\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.MenuForm.resources
+D:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+D:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+D:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+D:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+D:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.MenuForm.resources
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+D:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+F:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+F:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+F:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+F:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+F:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.AssemblyReference.cache
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.MenuForm.resources
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+F:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
+J:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.exe
+J:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.deps.json
+J:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.runtimeconfig.json
+J:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.dll
+J:\MillGame\WinFormsApp5\WinFormsApp5\bin\Debug\net6.0-windows\WinFormsApp5.pdb
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.Form1.resources
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.MenuForm.resources
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.GenerateResource.cache
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.GeneratedMSBuildEditorConfig.editorconfig
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfoInputs.cache
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.AssemblyInfo.cs
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.csproj.CoreCompileInputs.cache
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.dll
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\refint\WinFormsApp5.dll
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.pdb
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\WinFormsApp5.genruntimeconfig.cache
+J:\MillGame\WinFormsApp5\WinFormsApp5\obj\Debug\net6.0-windows\ref\WinFormsApp5.dll
